@@ -1,1 +1,1 @@
-[text](url)Welcome to the Rental Platform for Everyday Items wiki🚗
+![Teal and White Modern Healthcare Presentation](https://github.com/user-attachments/assets/13f0da20-b583-4d82-bbe5-b9247ee4de53)
