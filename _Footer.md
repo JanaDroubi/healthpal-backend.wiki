@@ -1,1 +1,1 @@
-Welcome to the Rental Platform for Everyday Items wiki🚗
+[text](url)Welcome to the Rental Platform for Everyday Items wiki🚗
