@@ -30,4 +30,4 @@ HealthPal aims to deliver an accessible, dependable, and transparent digital hea
 ## Demo:
 
 ## Project database UML:
-<img width="4565" height="3179" alt="Untitled (19)" src="https://github.com/user-attachments/assets/ff40eaf7-7746-4c08-a28f-780fcea3f024" />
+
