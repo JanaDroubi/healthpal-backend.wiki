@@ -36,4 +36,4 @@ HealthPal aims to deliver an accessible, dependable, and transparent digital hea
 For a clearer and high-quality view of the UML diagram, please download the PDF using the link:
 [HealthPAL UML Diagram](https://drive.google.com/file/d/1mF1v_4XgHuVHDV_Kj9XopEWMAN-4sQl_/view?usp=sharing)
 
-<img width="4700" height="620" alt="Untitled (19)" src="https://github.com/user-attachments/assets/cecf5cb5-476a-4b68-be7a-950bf4ac9152" />
+<img width="4700" height="600" alt="Untitled (19)" src="https://github.com/user-attachments/assets/cecf5cb5-476a-4b68-be7a-950bf4ac9152" />
