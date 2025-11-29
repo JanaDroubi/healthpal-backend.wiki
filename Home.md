@@ -23,6 +23,8 @@ HealthPal aims to deliver an accessible, dependable, and transparent digital hea
 
 ## Why Nodejs?
 
+## Tools used in the project:
+
 ## File Structure:
 
 ## API Documentation:
