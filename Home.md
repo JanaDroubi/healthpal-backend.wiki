@@ -86,6 +86,8 @@ _**Overall Flow**_
 
      Client → Routes → Middleware → Controllers → Services → Database → Response
 
+This structure makes HealthPal **extensible, maintainable, and ready for production**, with each feature operating independently while sharing a unified core.
+
 
 ## Why Nodejs?
 
@@ -95,6 +97,15 @@ Nodejs also provides a **rich ecosystem** (npm), **fast development**, **native 
 Its modular structure fits HealthPal’s architecture perfectly, making future expansion and maintenance clean and manageable.
 
 ## Tools used in the project:
+
+
+<img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/d26a0f1c-2f31-4b57-aa1b-49eca767075d" /> 
+   <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/bd563622-cdad-49e2-ad3c-8ac4a39c4f4b" />
+   <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/9111e371-02fc-47dd-a916-32fef50e5884" />
+   <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/362715f2-a5b1-4f88-aa0f-25c3e86224d9" />
+
+
+
 
 ## File Structure:
 
@@ -124,6 +135,8 @@ The following diagram provides an overview of the HealthPal backend file structu
 
 
 ## API Documentation:
+
+## Report for HealthPal Project:
 
 ## Demo:
 
