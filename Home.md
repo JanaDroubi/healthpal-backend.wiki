@@ -63,6 +63,31 @@ HealthPal integrates with several third-party APIs to enhance medical services a
 
 ## File Structure:
 
+The following diagram provides an overview of the HealthPal backend file structure, showcasing how the project is organized into modules for configuration, routing, controllers, services, and utilities. This structure ensures clean code separation, scalability, and ease of maintenance.
+
+
+     HEALTHPAL-BACKEND/
+     │
+     ├── config/           # Environment configurations and database setup
+     ├── constants/        # Global constants used across the project
+     ├── controllers/      # Route controllers handling API logic
+     ├── messages/         # HTML message templates used for consultations
+     ├── middleware/       # Authentication and request-handling middleware
+     ├── routes/           # API route definitions
+     ├── services/         # Business logic and reusable service functions
+     ├── socket/           # Realtime communication (Socket.io) logic
+     ├── utils/            # Helper utilities and common functions
+     │
+     ├── .env              # Environment variables
+     ├── .env.example      # Sample environment configuration
+     ├── .gitignore        # Git ignored files
+     ├── package.json      # Project dependencies and scripts
+     ├── package-lock.json # Locked dependency versions
+     ├── README.md         # Project documentation
+     └── server.js         # Application entry point
+
+
+
 ## API Documentation:
 
 ## Demo:
