@@ -88,14 +88,6 @@ _**Overall Flow**_
 
 This structure makes HealthPal **extensible, maintainable, and ready for production**, with each feature operating independently while sharing a unified core.
 
-
-## Why Nodejs?
-
-Nodejs was chosen for the HealthPal backend because it delivers **high performance**, **real-time communication**, and **excellent scalability**. Its non-blocking architecture allows the server to handle thousands of concurrent requests efficiently, which is essential for a multi-module healthcare platform.
-
-Nodejs also provides a **rich ecosystem** (npm), **fast development**, **native JSON handling**, and **strong support for real-time** features such as consultation chat, therapy messaging, and notifications.
-Its modular structure fits HealthPal’s architecture perfectly, making future expansion and maintenance clean and manageable.
-
 ## Tools used in the project:
 
 
@@ -103,6 +95,14 @@ Its modular structure fits HealthPal’s architecture perfectly, making future e
    <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/bd563622-cdad-49e2-ad3c-8ac4a39c4f4b" />
    <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/9111e371-02fc-47dd-a916-32fef50e5884" />
    <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/362715f2-a5b1-4f88-aa0f-25c3e86224d9" />
+
+
+## Why Nodejs?
+
+Nodejs was chosen for the HealthPal backend because it delivers **high performance**, **real-time communication**, and **excellent scalability**. Its non-blocking architecture allows the server to handle thousands of concurrent requests efficiently, which is essential for a multi-module healthcare platform.
+
+Nodejs also provides a **rich ecosystem** (npm), **fast development**, **native JSON handling**, and **strong support for real-time** features such as consultation chat, therapy messaging, and notifications.
+Its modular structure fits HealthPal’s architecture perfectly, making future expansion and maintenance clean and manageable.
 
 
 
