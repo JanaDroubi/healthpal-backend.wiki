@@ -59,6 +59,10 @@ HealthPal integrates with several third-party APIs to enhance medical services a
 
 ## Why Nodejs?
 
+Nodejs was chosen for the HealthPal backend because it delivers **high performance**, **real-time communication**, and **excellent scalability**. Its non-blocking architecture allows the server to handle thousands of concurrent requests efficiently, which is essential for a multi-module healthcare platform.
+Nodejs also provides a **rich ecosystem** (npm), **fast development**, **native JSON handling**, and **strong support for real-time** features such as consultation chat, therapy messaging, and notifications.
+Its modular structure fits HealthPal’s architecture perfectly, making future expansion and maintenance clean and manageable.
+
 ## Tools used in the project:
 
 ## File Structure:
