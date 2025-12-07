@@ -67,6 +67,8 @@ HealthPal integrates with several third-party APIs to enhance medical services a
 
 ## Demo:
 
+[HEALTHPAL's DEMO](https://drive.google.com/drive/folders/13wu2GaxWr8ZKkp5FwVSc91UlvtNaHkxO)
+
 ## Project database UML:
 
 For a clearer and high-quality view of the UML diagram, please download the PDF using the link:
