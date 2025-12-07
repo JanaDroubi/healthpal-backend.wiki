@@ -57,6 +57,36 @@ HealthPal integrates with several third-party APIs to enhance medical services a
 
 ## Project Architecture:
 
+The **HealthPal** Backend follows a **layered** architecture designed for scalability, maintainability, and clean separation of concerns.
+The system is organized into clear, independent layers—each responsible for a specific technical role—while all modules connect to a unified authentication and user-management core.
+
+_**Architecture Layers**_
+
+* **Routes Layer**
+
+Defines API endpoints and handles HTTP requests. Located in `/routes`.
+
+* **Controllers Layer**
+
+Processes requests, validates data, and triggers business logic. Located in `/controllers`.
+
+* **Services Layer**
+
+Contains reusable business logic and helper operations. Located in `/services`.
+
+* **Middleware Layer**
+
+Handles authentication, authorization, and request processing. Located in `/middleware`.
+
+* **Data Layer**
+
+MySQL connection, transactions, and queries. Located in `/config`.
+
+_**Overall Flow**_
+
+     Client → Routes → Middleware → Controllers → Services → Database → Response
+
+
 ## Why Nodejs?
 
 Nodejs was chosen for the HealthPal backend because it delivers **high performance**, **real-time communication**, and **excellent scalability**. Its non-blocking architecture allows the server to handle thousands of concurrent requests efficiently, which is essential for a multi-module healthcare platform.
