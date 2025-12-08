@@ -136,6 +136,8 @@ The following diagram provides an overview of the HealthPal backend file structu
 
 ## API Documentation:
 
+[APIs Documentation](https://docs.google.com/document/d/1Tovc-5J1Piis9skk8etRtDHxm1Ah-wjXX0mZMt1LAHU/edit?usp=sharing)
+
 ## Report for HealthPal Project:
 
 ## Demo:
