@@ -52,6 +52,65 @@ HealthPal supports instant communication between patients, doctors, and voluntee
 
 **4. External API Integrations**
 
+
+**OpenFDA API Integration**
+
+**Base URL:** `https://api.fda.gov`
+
+**API Type:** Public REST API
+
+**Authentication**: None required (free, open access)
+
+**Rate Limits:**
+
+* 240 requests per minute
+* 120,000 requests per day
+
+**Why OpenFDA?**
+
+The **FDA (U.S. Food and Drug Administration)** is a trusted, authoritative source for medical information. **OpenFDA** provides:
+
+* ✅ Official vaccine data from the U.S. government
+* ✅ Adverse event reporting from real-world usage
+* ✅ No API key required - completely free
+* ✅ Well-documented and reliable endpoints
+* ✅ Updated regularly with latest information
+
+**Endpoints Used**
+
+**1. Drug Label Search**
+
+`GET https://api.fda.gov/drug/label.json`
+
+**Parameters:**
+
+* search - Query string for vaccine name
+* limit - Number of results to return
+
+**Purpose:** Search for vaccine information including brand names, manufacturers, and indications.
+
+**2. Adverse Events**
+
+`GET https://api.fda.gov/drug/event.json`
+
+**Parameters:**
+
+* search - Vaccine name to search
+* count - Field to count (reactions)
+* limit - Number of results
+
+**Purpose:** Get reported side effects and adverse reactions for specific vaccines.
+
+**Integration Benefits**
+
+* Real-time Data - Always up-to-date vaccine information
+* Authoritative Source - FDA is the official U.S. health authority
+* No Maintenance - External database maintained by government
+* Enhanced Trust - Official data builds user confidence
+* Educational Value - Helps users make informed decisions
+
+
+
 HealthPal integrates with several third-party APIs to enhance medical services and provide more accurate, real-time information.
 (Text to be added later.)
 
