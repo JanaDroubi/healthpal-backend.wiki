@@ -135,6 +135,12 @@ The following diagram provides an overview of the HealthPal backend file structu
      └── server.js         # Application entry point
 
 
+## Project database UML:
+
+For a clearer and high-quality view of the UML diagram, please download the PDF using the link:
+[HealthPAL UML Diagram](https://drive.google.com/file/d/1mF1v_4XgHuVHDV_Kj9XopEWMAN-4sQl_/view?usp=sharing)
+
+<img alt="Untitled (19)" src="https://github.com/user-attachments/assets/cecf5cb5-476a-4b68-be7a-950bf4ac9152" />
 
 ## API Documentation:
 
@@ -148,9 +154,4 @@ You can explore a walkthrough of HealthPal’s main features through the demo li
 
 [HEALTHPAL's DEMO](https://drive.google.com/drive/folders/13wu2GaxWr8ZKkp5FwVSc91UlvtNaHkxO)
 
-## Project database UML:
 
-For a clearer and high-quality view of the UML diagram, please download the PDF using the link:
-[HealthPAL UML Diagram](https://drive.google.com/file/d/1mF1v_4XgHuVHDV_Kj9XopEWMAN-4sQl_/view?usp=sharing)
-
-<img alt="Untitled (19)" src="https://github.com/user-attachments/assets/cecf5cb5-476a-4b68-be7a-950bf4ac9152" />
