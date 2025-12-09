@@ -72,9 +72,6 @@ Defines API endpoints and handles HTTP requests. Located in `/routes`.
 
 Processes requests, validates data, and triggers business logic. Located in `/controllers`.
 
-* **Services Layer**
-
-Contains reusable business logic and helper operations. Located in `/services`.
 
 * **Middleware Layer**
 
@@ -86,7 +83,7 @@ MySQL connection, transactions, and queries. Located in `/config`.
 
 _**Overall Flow**_
 
-     Client → Routes → Middleware → Controllers → Services → Database → Response
+     Client → Routes → Middleware → Controllers → Database → Response
 
 This structure makes HealthPal **extensible, maintainable, and ready for production**, with each feature operating independently while sharing a unified core.
 
