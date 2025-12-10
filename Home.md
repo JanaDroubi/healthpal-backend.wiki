@@ -140,7 +140,7 @@ For a clearer and high-quality view of the UML diagram, please download the PDF 
 
 ## API Documentation:
 
-[APIs Documentation](https://docs.google.com/document/d/1Tovc-5J1Piis9skk8etRtDHxm1Ah-wjXX0mZMt1LAHU/edit?usp=sharing)
+[APIs Documentation](https://marahzaid.github.io/API-Documentation-HealthPal/)
 
 ## Report for HealthPal Project:
 
