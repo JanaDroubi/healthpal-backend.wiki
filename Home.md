@@ -119,7 +119,6 @@ The following diagram provides an overview of the HealthPal backend file structu
      ├── messages/         # HTML message templates used for consultations
      ├── middleware/       # Authentication and request-handling middleware
      ├── routes/           # API route definitions
-     ├── services/         # Business logic and reusable service functions
      ├── socket/           # Realtime communication (Socket.io) logic
      ├── utils/            # Helper utilities and common functions
      │
