@@ -142,8 +142,6 @@ For a clearer and high-quality view of the UML diagram, please download the PDF 
 
 [APIs Documentation](https://marahzaid.github.io/API-Documentation-HealthPal/)
 
-## Report for HealthPal Project:
-
 ## Demo:
 
 You can explore a walkthrough of HealthPal’s main features through the demo link below.
