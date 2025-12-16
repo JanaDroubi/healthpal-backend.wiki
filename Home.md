@@ -133,7 +133,7 @@ The following diagram provides an overview of the HealthPal backend file structu
 
 ## Project database UML:
 
-Database Schema Documentation: [DB Documentation](https://drive.google.com/file/d/1QSizZCOXtvavg7rb8FX9pZz1soI3L5v_/view?usp=drive_link)
+Database Schema Documentation: [DB Documentation](https://drive.google.com/file/d/1Q-qexqcG3uH7mr1wdCx_tMT2XQQvQN9A/view?usp=drive_link)
 
 For a clearer and high-quality view of the UML diagram, please download the PDF using the link:
 [HealthPAL UML Diagram](https://drive.google.com/file/d/1mF1v_4XgHuVHDV_Kj9XopEWMAN-4sQl_/view?usp=sharing)
