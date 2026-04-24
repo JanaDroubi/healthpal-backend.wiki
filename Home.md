@@ -148,6 +148,6 @@ For a clearer and high-quality view of the UML diagram, please download the PDF 
 
 You can explore a walkthrough of HealthPal’s main features through the demo link below.
 
-[HEALTHPAL's DEMO](https://drive.google.com/drive/folders/13wu2GaxWr8ZKkp5FwVSc91UlvtNaHkxO)
+[HEALTHPAL's DEMO](https://youtu.be/IRF3mMLwC2o?feature=shared
 
 
